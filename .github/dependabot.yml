@@ -6,6 +6,10 @@ updates:
     directory: '/'
     schedule:
       interval: 'monthly'
+    # Version updates wait a week after a release, so a compromised publish is
+    # usually caught upstream before it reaches a PR. Security updates skip it.
+    cooldown:
+      default-days: 7
     labels:
       - 'dependencies'
     # uv.lock is committed, so Dependabot maintains the lock as well as
@@ -21,6 +25,8 @@ updates:
     directory: '/'
     schedule:
       interval: 'monthly'
+    cooldown:
+      default-days: 7
     labels:
       - 'dependencies'
     groups:
