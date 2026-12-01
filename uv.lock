@@ -249,7 +249,7 @@ wheels = [
 
 [[package]]
 name = "robosystems-client"
-version = "2.42.1"
+version = "2.43.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
@@ -257,9 +257,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/51/ff/1c138aab003a6eff261b272219770accab1001394499d65a7a168d6f32c4/robosystems_client-2.42.1.tar.gz", hash = "sha256:064e5fe20ec05242599886d638e6969c59ca334176e57b8520ae498e35e6bfe1", size = 789972, upload-time = "2026-11-20T18:17:48.835Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d4/b1/70ba5f9eb4025aefc76f86688a9ef69213efb70295f06f5efadb12679864/robosystems_client-2.43.0.tar.gz", hash = "sha256:e9b403f792911394d53c48148c1cb411a5b3d60e9235569d491f0d2c060579e3", size = 791422, upload-time = "2026-11-24T04:45:54.386Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/37/cc/ebf56a1243135b1b7094ee95f7183c6e70426a57c872d289d0bbe3eb0cdc/robosystems_client-2.42.1-py3-none-any.whl", hash = "sha256:42df8ca6a8f9d6a3e4cf482115f5499126b724a779e649a560c121bc9dabcb47", size = 1715907, upload-time = "2026-11-20T18:17:47.191Z" },
+    { url = "https://files.pythonhosted.org/packages/bb/2e/5d36f71ccb1896f2ecf81871a9e6df740734f4371f96c9ce8c6748c2d20e/robosystems_client-2.43.0-py3-none-any.whl", hash = "sha256:522abdcd6a2bb9c0b507e00b3732dd2a14c4e2f2dc63ae0837d63b68ed222550", size = 1717890, upload-time = "2026-11-24T04:45:52.554Z" },
 ]
 
 [[package]]
